@@ -7,7 +7,8 @@ const highlights = [
   "Production video-intelligence systems",
   "Direct collaboration with US CEO/CTO stakeholders",
   "GenAI-powered enterprise assistants",
-  "LLM fine-tuning R&D (personal post-training project)",
+  "LLM fine-tuning R&D (LoRA, continued pre-training)",
+  "Published LLM observability SDK on PyPI",
 ];
 
 function About() {

@@ -73,6 +73,20 @@ function CaseStudy() {
                   {repo.label}
                 </Button>
               ))}
+            {project.extraLinks &&
+              project.extraLinks.map((link) => (
+                <Button
+                  key={link.url}
+                  as="a"
+                  href={link.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  variant="onDark"
+                >
+                  <Icon name="external" size={16} />
+                  {link.label}
+                </Button>
+              ))}
             {project.liveUrl && (
               <Button
                 as="a"

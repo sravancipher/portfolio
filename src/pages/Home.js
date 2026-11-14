@@ -7,6 +7,7 @@ import Services from "../components/Services";
 import Expertise from "../components/Expertise";
 import Experience from "../components/Experience";
 import FeaturedProjects from "../components/FeaturedProjects";
+import Research from "../components/Research";
 import Education from "../components/Education";
 import Contact from "../components/Contact";
 import Footer from "../components/Footer";
@@ -33,6 +34,7 @@ function Home() {
         <Expertise />
         <Experience />
         <FeaturedProjects />
+        <Research />
         <Education />
         <Contact />
       </main>

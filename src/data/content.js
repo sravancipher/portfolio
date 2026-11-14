@@ -4,7 +4,7 @@ export const profile = {
   tagline:
     "Building production-grade AI, computer vision, and GenAI-powered applications.",
   summary:
-    "AI/ML Engineer with nearly 2 years of experience building production computer vision and Generative AI systems. Shipped a real-time video analytics platform processing 20+ live CCTV streams (YOLO, InsightFace, NVIDIA Triton, AWS Kinesis Video Streams) and cut end-to-end latency 83%. Builds RAG and knowledge-graph pipelines (Neo4j, FastAPI) for a US client's enterprise AI, and explores LLM fine-tuning in personal R&D. Also builds full-stack applications (React, Spring Boot) in personal projects and published a pip-installable LLM observability SDK on PyPI.",
+    "AI/ML Engineer with nearly 2 years of experience building production machine learning, deep learning, computer vision, and Generative AI systems. Shipped a real-time video analytics platform processing 20+ live CCTV streams (YOLO, InsightFace, NVIDIA Triton, AWS Kinesis Video Streams) and cut end-to-end latency 83%. Builds RAG and knowledge-graph pipelines (Neo4j, FastAPI) for a US client's enterprise AI, and explores LLM fine-tuning (LoRA, CPT) and agentic AI in personal R&D. Also builds full-stack applications (React, Spring Boot) in personal projects and published a pip-installable LLM observability SDK on PyPI.",
   availability:
     "Currently full-time at Parabola9 — open to new full-time roles as well as freelance / contract engagements.",
   location: "Mangalagiri, India",
@@ -43,7 +43,19 @@ export const services = [
     title: "GenAI & LLM-Powered Applications",
     description:
       "Retrieval-augmented generation, semantic search and knowledge-graph-backed assistants that turn unstructured content into answers.",
-    tags: ["RAG", "LangGraph", "Semantic Search", "Neo4j"],
+    tags: ["RAG", "LangGraph", "Semantic Search", "Neo4j", "Qdrant", "pgvector"],
+  },
+  {
+    title: "LLM Fine-Tuning & Evaluation",
+    description:
+      "Hands-on fine-tuning of open models — supervised fine-tuning, LoRA and continued pre-training — measured against evaluation accuracy to see what actually moves the needle.",
+    tags: ["LoRA", "SFT", "Continued Pre-Training", "PyTorch", "RunPod"],
+  },
+  {
+    title: "Agentic AI & MCP Integrations",
+    description:
+      "Agent workflows, persona routing and Model Context Protocol servers that plug AI products into the tools people already use, such as Microsoft Teams and Copilot.",
+    tags: ["LangGraph", "MCP", "Microsoft Copilot", "Microsoft Teams"],
   },
   {
     title: "Backend & API Engineering",
@@ -69,34 +81,102 @@ export const services = [
       "Ingestion and transformation pipelines that bring enterprise data sources into a structured, queryable form.",
     tags: ["Azure Data Factory", "Apache NiFi", "Databricks"],
   },
+  {
+    title: "LLM Observability & Dev Tooling",
+    description:
+      "Logging, root-cause analysis and alerting for AI-backed apps, shipped as a pip-installable SDK, with CI/CD pipelines and load testing to keep releases safe.",
+    tags: ["PyPI SDK", "GitHub Actions", "Ruff", "Locust"],
+  },
 ];
 
 export const techStack = [
-  { category: "Languages", items: ["Python", "Java"] },
-  { category: "Backend", items: ["FastAPI", "Spring Boot", "REST APIs"] },
+  { category: "Languages", items: ["Python", "Java", "SQL"] },
   {
-    category: "AI/ML",
+    category: "Computer Vision",
     items: [
       "YOLO",
+      "BoT-SORT",
       "InsightFace (Buffalo)",
-      "RAG",
-      "LangGraph",
-      "LLM Fine-Tuning",
-      "Triton Inference Server",
+      "OpenCV",
+      "Object Detection",
     ],
   },
   {
-    category: "Cloud & DevOps",
-    items: ["AWS EC2", "AWS S3", "AWS Lambda", "Kinesis", "Docker"],
+    category: "ML & Deep Learning",
+    items: [
+      "PyTorch",
+      "TensorFlow",
+      "Keras",
+      "pandas",
+      "NLP",
+      "Speech-to-Text",
+      "Text-to-Speech",
+    ],
   },
-  { category: "Databases", items: ["MySQL", "Neo4j (Cypher)"] },
+  {
+    category: "GenAI & LLMs",
+    items: [
+      "LLM Fine-Tuning",
+      "LoRA",
+      "Continued Pre-Training",
+      "RAG",
+      "AI Agents (LangGraph)",
+      "Model Context Protocol (MCP)",
+    ],
+  },
+  { category: "Backend", items: ["FastAPI", "Spring Boot", "REST APIs"] },
+  { category: "Frontend", items: ["React JS", "HTML", "CSS", "Bootstrap"] },
+  {
+    category: "Cloud Platforms",
+    items: [
+      "AWS EC2",
+      "AWS S3",
+      "AWS Lambda",
+      "Kinesis Video Streams",
+      "Azure Data Factory",
+      "Azure DevOps",
+      "Akash Network (GPU)",
+    ],
+  },
+  {
+    category: "MLOps & DevOps",
+    items: [
+      "MLOps (model serving)",
+      "NVIDIA Triton",
+      "TensorRT",
+      "Inference Optimization",
+      "Docker",
+      "GitHub Actions (CI/CD)",
+      "Ruff",
+    ],
+  },
+  {
+    category: "Databases",
+    items: [
+      "Qdrant",
+      "pgvector",
+      "MySQL",
+      "PostgreSQL",
+      "Neo4j (Cypher)",
+    ],
+  },
   {
     category: "Data & Analytics",
     items: ["Databricks", "Azure Data Factory", "Apache NiFi"],
   },
-  { category: "Frontend", items: ["React JS", "HTML", "CSS", "Bootstrap"] },
-  { category: "Testing & Performance", items: ["Locust"] },
-  { category: "Tools", items: ["Git", "Postman", "Jupyter", "VS Code"] },
+  { category: "Testing & Performance", items: ["Locust (load testing)"] },
+  {
+    category: "Tools",
+    items: [
+      "Git",
+      "Postman",
+      "Microsoft Power Automate",
+      "Microsoft Teams",
+      "Microsoft Copilot",
+      "Jupyter",
+      "VS Code",
+    ],
+  },
 ];
 
 export const experience = [
@@ -109,7 +189,8 @@ export const experience = [
       "Co-developed a real-time video analytics platform processing 20+ live CCTV streams at 5 FPS with 10-second end-to-end event latency, using FastAPI microservices and GPU-based computer vision inference.",
       "Fully automated footage ingestion for 20+ cameras (zero manual steps) with a serverless pipeline on AWS Lambda, Kinesis Video Streams, and S3.",
       "Cut end-to-end latency 83% (60 s → 10 s) by serving YOLO and InsightFace models on NVIDIA Triton Inference Server with TensorRT, FP16, and dynamic batching across 20+ concurrent streams.",
-      "Built a PyTorch computer vision pipeline (YOLO, BoT-SORT, InsightFace) for real-time person detection, tracking, and face recognition, reaching 80% accuracy.",
+      "Built a PyTorch computer vision pipeline (YOLO, BoT-SORT, InsightFace, OpenCV) for real-time object detection, person tracking, and face recognition, reaching 80% accuracy.",
+      "Implemented face recognition matching and clustering with face embeddings stored in a vector database.",
       "Containerized and deployed 5+ AI microservices with Docker on AWS EC2.",
       "Delivered a real-time warehouse surveillance system detecting PPE violations and security events across 20+ cameras.",
       "Collaborate with the CTO and co-founders on project planning, architecture decisions, and status updates.",
@@ -122,11 +203,15 @@ export const experience = [
     period: "Feb 2026 – Present",
     location: "Mangalagiri, India",
     bullets: [
-      "Redesigned Neo4j knowledge-graph pipelines (Cypher) powering enterprise RAG search across internal documentation, improving retrieval relevance.",
-      "Built FastAPI APIs for enterprise document ingestion and semantic retrieval, grounding Generative AI answers for internal business users.",
       "Built Azure Data Factory ETL pipelines ingesting Azure DevOps work items and Azure File Share documents into Bronze/Silver/Gold layers, expanding AI knowledge coverage.",
-      "Load-tested LLM-backed APIs with Locust to find performance bottlenecks before production release.",
-      "Building a RAG assistant over SAP data and enterprise documents for the client's Enterprise AI Harness.",
+      "Built FastAPI APIs for enterprise document ingestion and semantic retrieval, grounding Generative AI answers for internal business users.",
+      "Building a RAG assistant over SAP data and enterprise documents for the client's Enterprise AI Harness, built on a semantic layer and knowledge graphs.",
+      "Redesigned Neo4j knowledge-graph pipelines (Cypher) powering enterprise RAG search across internal documentation, improving retrieval relevance.",
+      "Converted the product into Model Context Protocol (MCP) servers and exposed them to Microsoft Copilot.",
+      "Contributed to integrating the applications with Microsoft Teams.",
+      "Developed persona routers, based on the plugin concept, that automatically route users to the right persona from their profile.",
+      "Designed an in-app survey and feedback feature modeled on Claude's session feedback prompt (\"How is Claude doing this session?\").",
+      "Evaluated LLM-backed APIs with Locust load tests, measuring p50, p95, and p99 latency and error rates to find performance bottlenecks before production release.",
     ],
   },
 ];
@@ -137,7 +222,7 @@ export const featuredProjects = [
     name: "Video Intelligence & CCTV Analytics Platform",
     kind: "Professional work — Parabola9",
     summary:
-      "Production video-analytics platform turning 10+ live CCTV streams into real-time detection, tracking and event alerts.",
+      "Production video-analytics platform turning 20+ live CCTV streams into real-time detection, tracking and event alerts.",
     tech: [
       "FastAPI",
       "AWS Lambda",
@@ -147,6 +232,8 @@ export const featuredProjects = [
       "YOLO",
       "BoT-SORT",
       "InsightFace",
+      "OpenCV",
+      "Vector Database",
       "Docker",
       "AWS EC2",
       "Akash Network",
@@ -155,9 +242,9 @@ export const featuredProjects = [
     problem:
       "Facilities relying on live CCTV had no automated way to detect security events, PPE non-compliance, or track individuals across multiple concurrent camera streams in real time — visibility depended on manual monitoring of raw footage.",
     solution:
-      "Designed and deployed a production video-intelligence platform that ingests 10+ live CCTV streams, runs real-time computer-vision inference (person detection, multi-object tracking, face recognition) and flags security and PPE-compliance events automatically, served through containerized, GPU-accelerated microservices.",
+      "Designed and deployed a production video-intelligence platform that ingests 20+ live CCTV streams, runs real-time computer-vision inference (person detection, multi-object tracking, face recognition) and flags security and PPE-compliance events automatically, served through containerized, GPU-accelerated microservices.",
     contribution:
-      "Built the serverless ingestion pipeline (AWS Lambda, Kinesis Video Streams, S3) and a parallel real-time ingestion path with Apache NiFi; optimized model serving on NVIDIA Triton Inference Server for concurrent multi-stream inference; developed the computer-vision pipeline combining YOLO, BoT-SORT and InsightFace for detection, tracking and face recognition; containerized 5+ AI microservices on Docker/EC2; and built the PPE-compliance detection platform for a government-facility client — collaborating directly with the company's CEO and CTO on architecture and deployment decisions.",
+      "Built the serverless ingestion pipeline (AWS Lambda, Kinesis Video Streams, S3) and a parallel real-time ingestion path with Apache NiFi; optimized model serving on NVIDIA Triton Inference Server for concurrent multi-stream inference; developed the computer-vision pipeline combining YOLO, BoT-SORT, InsightFace and OpenCV for detection, tracking and face recognition, with face-embedding matching and clustering backed by a vector database; containerized 5+ AI microservices on Docker/EC2; and built the PPE-compliance detection platform for a government-facility client — collaborating directly with the company's CEO and CTO on architecture and deployment decisions.",
     outcome:
       "Eliminated manual video handling, enabled real-time event detection across concurrent streams, reduced model-serving latency, cut deployment time through containerization, and reduced infrastructure cost by moving GPU inference to Akash Network.",
   },
@@ -173,6 +260,9 @@ export const featuredProjects = [
       "Azure Data Factory",
       "Semantic Layer",
       "AI Agents",
+      "Neo4j",
+      "MCP",
+      "Microsoft Teams",
       "Locust",
     ],
     problem:
@@ -180,7 +270,7 @@ export const featuredProjects = [
     solution:
       "Building an AI-powered chat assistant on top of SAP-sourced business data: ETL pipelines bring data from multiple sources into Databricks tables through a Bronze/Silver/Gold pipeline, a semantic layer sits on top of those tables to give the agent structured context, and the chat agent uses that layer to answer business questions conversationally.",
     contribution:
-      "Contracted as an AI engineer on the engagement, working across backend systems — developing the FastAPI APIs, building the Azure Data Factory ETL pipelines that ingest Azure DevOps and Azure File Share data into Databricks, contributing to the semantic layer over those tables, and working on the conversational agent logic alongside the engineering team. Also ran large-scale Locust load testing to catch performance bottlenecks ahead of production.",
+      "Contracted as an AI engineer on the engagement, working across backend systems — developing the FastAPI APIs, building the Azure Data Factory ETL pipelines that ingest Azure DevOps and Azure File Share data into Databricks, contributing to the semantic layer over those tables, and working on the conversational agent logic alongside the engineering team. Beyond the core assistant: converted the product into Model Context Protocol (MCP) servers exposed to Microsoft Copilot, contributed to the Microsoft Teams integration, built persona routers that send users to the right persona based on their profile, and designed an in-app survey and feedback feature. Also ran Locust load tests measuring p50/p95/p99 latency and error rates to catch performance bottlenecks ahead of production.",
     outcome:
       "A chat assistant that gives business users direct, conversational access to SAP-sourced enterprise data grounded in a structured semantic layer rather than raw table lookups, with backend scalability validated under load ahead of production rollout.",
   },
@@ -195,20 +285,28 @@ export const featuredProjects = [
       "PostgreSQL",
       "React",
       "Multi-Provider LLMs",
-      "Python SDK",
+      "Python SDK (PyPI)",
       "Cloud Webhooks (AWS/Azure/GCP)",
+      "Microsoft Power Automate",
+      "GitHub Actions",
     ],
     liveUrl: "https://logiq.thetechvoyager.in/",
+    extraLinks: [
+      {
+        label: "SDK on PyPI",
+        url: "https://pypi.org/project/project-monitor-sdk/",
+      },
+    ],
     liveNote:
-      "Applications integrate via the installable project-monitor-sdk Python package, or via native AWS/Azure/GCP alert webhooks.",
+      "Applications integrate via the pip-installable project-monitor-sdk Python package (published on PyPI), or via native AWS/Azure/GCP alert webhooks.",
     problem:
       "Teams integrating AI or backend services into their applications need a way to monitor logs, understand root causes, and get alerted when something breaks — without standing up and maintaining a full observability stack themselves.",
     solution:
-      "Built LogIQ, a multi-tenant observability platform: applications ship structured logs to a FastAPI + PostgreSQL backend through a lightweight Python SDK, or through native AWS/Azure/GCP alert webhooks normalized into the same log model. The backend computes per-service health, generates AI-assisted root-cause analysis — backed by a choice of LLM providers (Ollama, OpenAI-compatible, Azure OpenAI, Anthropic, or AWS Bedrock) with a rule-based fallback when AI is disabled or unavailable — and can alert over Slack, Teams, or email. A React dashboard covers log exploration, AI insights, per-service health, and integration management.",
+      "Built LogIQ, a multi-tenant observability platform: applications ship structured logs to a FastAPI + PostgreSQL backend through a lightweight Python SDK, or through native AWS/Azure/GCP alert webhooks normalized into the same log model. The backend computes per-service health, generates AI-assisted root-cause analysis — backed by a choice of LLM providers (Ollama, OpenAI-compatible, Azure OpenAI, Anthropic, or AWS Bedrock) with a rule-based fallback when AI is disabled or unavailable — and can alert over Slack, email, or Microsoft Teams (via Microsoft Power Automate workflows). A debugging chat assistant helps pinpoint the source file behind an error, and a React dashboard covers log exploration, AI insights, per-service health, and integration management.",
     contribution:
-      "Designed and built the system end-to-end: the log-ingestion API with idempotent, cursor-paginated querying; the multi-provider AI root-cause-analysis engine with automatic rule-based fallback; per-project LLM and alert-channel configuration so each project can use its own provider or notification channels; the cloud-webhook normalizer that ingests native AWS/Azure/GCP alerts into the same log model; the background worker that drives automatic health-check alerting; the React dashboard; and the installable Python SDK client applications use to ship logs.",
+      "Designed and built the system end-to-end: the log-ingestion API with idempotent, cursor-paginated querying; the multi-provider AI root-cause-analysis engine with automatic rule-based fallback; per-project LLM and alert-channel configuration so each project can use its own provider or notification channels; the cloud-webhook normalizer that ingests native AWS/Azure/GCP alerts into the same log model; the background worker that drives automatic health-check alerting; the debugging chat assistant that identifies the source error file; multi-channel alerting including Microsoft Teams through Power Automate workflows; the React dashboard; the installable Python SDK client applications use to ship logs, published on PyPI; and GitHub Actions CI/CD pipelines with Ruff linting, automated checks, security-issue flagging and a deployment stage.",
     outcome:
-      "A working, deployed observability platform — live at logiq.thetechvoyager.in — that turns raw application logs into AI-generated root-cause analysis and proactive alerts instead of manual log-diving, with support for five different LLM providers so it can adapt to whichever one a team already uses.",
+      "A working, deployed observability platform — live at logiq.thetechvoyager.in and validated end-to-end on a real project — that turns raw application logs into AI-generated root-cause analysis and proactive alerts instead of manual log-diving, with support for five different LLM providers so it can adapt to whichever one a team already uses.",
   },
   {
     slug: "parabot",
@@ -285,4 +383,56 @@ export const education = [
     period: "2018 – 2019",
     detail: "CGPA: 10",
   },
+];
+
+export const research = [
+  {
+    title: "LLM Fine-Tuning on a Qwen 2B Model",
+    status: "In progress",
+    featured: true,
+    metric: { from: "38%", to: "44%", label: "evaluation accuracy after continued pre-training" },
+    description:
+      "Ran fine-tuning experiments on a Qwen 2B model using RunPod GPUs. Supervised fine-tuning (SFT) did not meet the accuracy goal, so I shifted to continued pre-training (CPT) on the base model, which raised evaluation accuracy from 38% to 44%. I then analyzed why the gain was limited, tuned the training recipes, and am retraining with revised configs.",
+    tags: ["LoRA", "SFT", "Continued Pre-Training", "RunPod", "Evaluation"],
+  },
+  {
+    title: "AI Operator",
+    status: "Building",
+    description:
+      "An AI agent that audits work against company rules and makes corrections through an approval workflow, so a human signs off before any change lands.",
+    tags: ["AI Agents", "Approval Workflow"],
+  },
+  {
+    title: "Agentic AI Testing Platform",
+    status: "Building",
+    description:
+      "A testing platform for agents, plus research into standard communication protocols that let a testing agent talk to many different agents.",
+    tags: ["Agentic AI", "Agent Protocols", "Testing"],
+  },
+  {
+    title: "Voice Assistant",
+    status: "Building",
+    description:
+      "A voice feature covering session management and the speech-to-text and text-to-speech preprocessing around it.",
+    tags: ["STT", "TTS", "Session Management"],
+  },
+  {
+    title: "Organization-Level Memory Layer",
+    status: "Researching",
+    description:
+      "Researching a shared memory layer for enterprise AI, with access control modeled on SharePoint ACLs, and drafting its implementation plan.",
+    tags: ["Enterprise AI", "Access Control", "Memory"],
+  },
+  {
+    title: "CI/CD for Personal Projects",
+    status: "Shipped",
+    description:
+      "GitHub Actions pipelines with Ruff linting, automated CI checks, security-issue flagging and a continuous-deployment stage.",
+    tags: ["GitHub Actions", "Ruff", "CI/CD"],
+  },
+];
+
+export const honors = [
+  "Achieved NCC \"B\" and \"C\" Certificates.",
+  "Received Certificate of Participation and Certificate of Appreciation, National Level Techno Management Fest.",
 ];
