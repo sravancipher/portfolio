@@ -10,7 +10,7 @@ function Research() {
       id="research"
       eyebrow="Personal R&D"
       title="What I'm exploring on my own time"
-      subtitle="Hands-on experiments in LLM fine-tuning and agentic AI. Some are still in progress, and I report the results as they are, including what didn't work."
+      subtitle="Hands-on experiments in LLM fine-tuning, agentic AI and voice agents. Some are still in progress, and I report the results as they are, including what didn't work."
     >
       <div className={styles.grid}>
         {research.map((item) => (

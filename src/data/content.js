@@ -4,7 +4,7 @@ export const profile = {
   tagline:
     "Building production-grade AI, computer vision, and GenAI-powered applications.",
   summary:
-    "AI/ML Engineer with nearly 2 years of experience building production machine learning, deep learning, computer vision, and Generative AI systems. Shipped a real-time video analytics platform processing 20+ live CCTV streams (YOLO, InsightFace, NVIDIA Triton, AWS Kinesis Video Streams) and cut end-to-end latency 83%. Builds RAG and knowledge-graph pipelines (Neo4j, FastAPI) for a US client's enterprise AI, and explores LLM fine-tuning (LoRA, CPT) and agentic AI in personal R&D. Also builds full-stack applications (React, Spring Boot) in personal projects and published a pip-installable LLM observability SDK on PyPI.",
+    "AI/ML Engineer with 2 years of experience building production machine learning, deep learning, computer vision, and Generative AI systems. Shipped a real-time video analytics platform processing 20+ live CCTV streams (YOLO, InsightFace, NVIDIA Triton, AWS Kinesis Video Streams) and cut end-to-end latency 83%. Builds RAG, knowledge-graph, and multi-agent systems (Neo4j, FastAPI, orchestrator and sub-agents) for a US client's enterprise AI. In personal R&D, built a WebRTC voice agent (STT/TTS) and explores LLM post-training (LoRA, CPT). Also builds full-stack applications (React, Spring Boot) and published a pip-installable LLM observability SDK on PyPI.",
   availability:
     "Currently full-time at Parabola9 — open to new full-time roles as well as freelance / contract engagements.",
   location: "Mangalagiri, India",
@@ -42,8 +42,8 @@ export const services = [
   {
     title: "GenAI & LLM-Powered Applications",
     description:
-      "Retrieval-augmented generation, semantic search and knowledge-graph-backed assistants that turn unstructured content into answers.",
-    tags: ["RAG", "LangGraph", "Semantic Search", "Neo4j", "Qdrant", "pgvector"],
+      "Retrieval-augmented generation, semantic search, knowledge-graph-backed assistants and real-time voice agents that turn unstructured content and conversations into answers.",
+    tags: ["RAG", "LangGraph", "Semantic Search", "Neo4j", "Qdrant", "pgvector", "Voice Agents"],
   },
   {
     title: "LLM Fine-Tuning & Evaluation",
@@ -54,14 +54,14 @@ export const services = [
   {
     title: "Agentic AI & MCP Integrations",
     description:
-      "Agent workflows, persona routing and Model Context Protocol servers that plug AI products into the tools people already use, such as Microsoft Teams and Copilot.",
-    tags: ["LangGraph", "MCP", "Microsoft Copilot", "Microsoft Teams"],
+      "Multi-agent orchestration, persona routing and Model Context Protocol servers that plug AI products into the tools people already use, such as Microsoft Teams and Copilot.",
+    tags: ["Multi-Agent Orchestration", "LangGraph", "MCP", "Microsoft Copilot", "Microsoft Teams"],
   },
   {
     title: "Backend & API Engineering",
     description:
-      "Production microservices and REST APIs that power AI inference, data ingestion and application logic at scale.",
-    tags: ["FastAPI", "Spring Boot", "REST APIs"],
+      "Production microservices and REST APIs that power AI inference, data ingestion and application logic at scale, with webhook and real-time WebRTC integrations.",
+    tags: ["FastAPI", "Spring Boot", "REST APIs", "Microservices", "WebRTC", "Webhooks"],
   },
   {
     title: "Cloud Infrastructure & MLOps",
@@ -90,7 +90,7 @@ export const services = [
 ];
 
 export const techStack = [
-  { category: "Languages", items: ["Python", "Java", "SQL"] },
+  { category: "Languages", items: ["Python", "Java", "JavaScript", "SQL"] },
   {
     category: "Computer Vision",
     items: [
@@ -109,8 +109,8 @@ export const techStack = [
       "Keras",
       "pandas",
       "NLP",
-      "Speech-to-Text",
-      "Text-to-Speech",
+      "Speech-to-Text (faster-whisper, NVIDIA Parakeet)",
+      "Text-to-Speech (Kokoro)",
     ],
   },
   {
@@ -121,10 +121,21 @@ export const techStack = [
       "Continued Pre-Training",
       "RAG",
       "AI Agents (LangGraph)",
+      "Multi-Agent Orchestration",
       "Model Context Protocol (MCP)",
     ],
   },
-  { category: "Backend", items: ["FastAPI", "Spring Boot", "REST APIs"] },
+  {
+    category: "Backend",
+    items: [
+      "FastAPI",
+      "Spring Boot",
+      "REST APIs",
+      "Microservices",
+      "WebRTC",
+      "Webhooks",
+    ],
+  },
   { category: "Frontend", items: ["React JS", "HTML", "CSS", "Bootstrap"] },
   {
     category: "Cloud Platforms",
@@ -199,7 +210,7 @@ export const experience = [
   },
   {
     role: "AI/ML Engineer",
-    org: "Parabola9 – US Client Project: Rich's",
+    org: "Parabola9 – US Enterprise Client Project",
     period: "Feb 2026 – Present",
     location: "Mangalagiri, India",
     bullets: [
@@ -210,6 +221,7 @@ export const experience = [
       "Converted the product into Model Context Protocol (MCP) servers and exposed them to Microsoft Copilot.",
       "Contributed to integrating the applications with Microsoft Teams.",
       "Developed persona routers, based on the plugin concept, that automatically route users to the right persona from their profile.",
+      "Built auto persona selection with sub-agents: business users rarely know which expertise their problem needs, so an orchestrator agent decides which personas are required, invokes the matching sub-agents, and streams and manages their responses efficiently.",
       "Designed an in-app survey and feedback feature modeled on Claude's session feedback prompt (\"How is Claude doing this session?\").",
       "Evaluated LLM-backed APIs with Locust load tests, measuring p50, p95, and p99 latency and error rates to find performance bottlenecks before production release.",
     ],
@@ -246,7 +258,7 @@ export const featuredProjects = [
     contribution:
       "Built the serverless ingestion pipeline (AWS Lambda, Kinesis Video Streams, S3) and a parallel real-time ingestion path with Apache NiFi; optimized model serving on NVIDIA Triton Inference Server for concurrent multi-stream inference; developed the computer-vision pipeline combining YOLO, BoT-SORT, InsightFace and OpenCV for detection, tracking and face recognition, with face-embedding matching and clustering backed by a vector database; containerized 5+ AI microservices on Docker/EC2; and built the PPE-compliance detection platform for a government-facility client — collaborating directly with the company's CEO and CTO on architecture and deployment decisions.",
     outcome:
-      "Eliminated manual video handling, enabled real-time event detection across concurrent streams, reduced model-serving latency, cut deployment time through containerization, and reduced infrastructure cost by moving GPU inference to Akash Network.",
+      "Fully automated footage ingestion for 20+ cameras with zero manual steps, and real-time event detection at 5 FPS with 10-second end-to-end latency across concurrent streams. Serving models on Triton with TensorRT, FP16 and dynamic batching cut end-to-end latency 83% (60 s to 10 s); the computer-vision pipeline reached 80% accuracy; containerization cut deployment time; and moving GPU inference to Akash Network reduced infrastructure cost.",
   },
   {
     slug: "sap-ai-chat-assistant",
@@ -260,6 +272,7 @@ export const featuredProjects = [
       "Azure Data Factory",
       "Semantic Layer",
       "AI Agents",
+      "Multi-Agent Orchestration",
       "Neo4j",
       "MCP",
       "Microsoft Teams",
@@ -270,7 +283,7 @@ export const featuredProjects = [
     solution:
       "Building an AI-powered chat assistant on top of SAP-sourced business data: ETL pipelines bring data from multiple sources into Databricks tables through a Bronze/Silver/Gold pipeline, a semantic layer sits on top of those tables to give the agent structured context, and the chat agent uses that layer to answer business questions conversationally.",
     contribution:
-      "Contracted as an AI engineer on the engagement, working across backend systems — developing the FastAPI APIs, building the Azure Data Factory ETL pipelines that ingest Azure DevOps and Azure File Share data into Databricks, contributing to the semantic layer over those tables, and working on the conversational agent logic alongside the engineering team. Beyond the core assistant: converted the product into Model Context Protocol (MCP) servers exposed to Microsoft Copilot, contributed to the Microsoft Teams integration, built persona routers that send users to the right persona based on their profile, and designed an in-app survey and feedback feature. Also ran Locust load tests measuring p50/p95/p99 latency and error rates to catch performance bottlenecks ahead of production.",
+      "Contracted as an AI engineer on the engagement, working across backend systems — developing the FastAPI APIs, building the Azure Data Factory ETL pipelines that ingest Azure DevOps and Azure File Share data into Databricks, contributing to the semantic layer over those tables, and working on the conversational agent logic alongside the engineering team. Beyond the core assistant: converted the product into Model Context Protocol (MCP) servers exposed to Microsoft Copilot, contributed to the Microsoft Teams integration, built persona routers that send users to the right persona based on their profile, built auto persona selection where an orchestrator agent decides which personas a business problem needs, invokes the matching sub-agents and streams and manages their responses, redesigned the Neo4j knowledge-graph pipelines behind enterprise search, and designed an in-app survey and feedback feature. Also ran Locust load tests measuring p50/p95/p99 latency and error rates to catch performance bottlenecks ahead of production.",
     outcome:
       "A chat assistant that gives business users direct, conversational access to SAP-sourced enterprise data grounded in a structured semantic layer rather than raw table lookups, with backend scalability validated under load ahead of production rollout.",
   },
@@ -343,7 +356,7 @@ export const featuredProjects = [
     contribution:
       "Built both the React front end and the Spring Boot REST API back end, including the MySQL schema, JSON APIs, and SMTP-driven email confirmation flows for authentication.",
     outcome:
-      "A deployed, publicly viewable OTT platform demonstrating full-stack ownership from database design to UI polish.",
+      "A complete full-stack OTT platform, with source code for both the front end and the back end on GitHub, demonstrating full-stack ownership from database design to UI polish.",
   },
   {
     slug: "stress-prediction",
@@ -410,11 +423,11 @@ export const research = [
     tags: ["Agentic AI", "Agent Protocols", "Testing"],
   },
   {
-    title: "Voice Assistant",
-    status: "Building",
+    title: "Voice Agent for Customer Calls",
+    status: "Built",
     description:
-      "A voice feature covering session management and the speech-to-text and text-to-speech preprocessing around it.",
-    tags: ["STT", "TTS", "Session Management"],
+      "A voice agent that handles customer product-issue calls on the business side with no human picking up. A live call path runs over WebRTC and webhooks, speech is transcribed with STT models (browser-native, faster-whisper, NVIDIA Parakeet), an agent acts as the business representative and asks follow-up questions, and replies are spoken back through Kokoro TTS.",
+    tags: ["WebRTC", "Webhooks", "faster-whisper", "NVIDIA Parakeet", "Kokoro TTS"],
   },
   {
     title: "Organization-Level Memory Layer",

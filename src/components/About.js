@@ -5,8 +5,9 @@ import styles from "./About.module.css";
 
 const highlights = [
   "Production video-intelligence systems",
-  "Direct collaboration with US CEO/CTO stakeholders",
-  "GenAI-powered enterprise assistants",
+  "Direct collaboration with the CTO, co-founders and US client stakeholders",
+  "GenAI-powered enterprise assistants and multi-agent orchestration",
+  "Real-time WebRTC voice agent (STT/TTS)",
   "LLM fine-tuning R&D (LoRA, continued pre-training)",
   "Published LLM observability SDK on PyPI",
 ];
